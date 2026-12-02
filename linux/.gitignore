@@ -1,0 +1,4 @@
+build/
+build-deb/
+dist/
+CMakeLists.txt.user

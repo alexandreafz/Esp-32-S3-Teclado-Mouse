@@ -1,0 +1,8 @@
+# Configurações pessoais (nome, PIN) — nunca enviar
+secrets.h
+
+# Arquivos locais
+build/
+# notas pessoais (não vão para o GitHub)
+LEIA-ME-local.md
+resumos.txt

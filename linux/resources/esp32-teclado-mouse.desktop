@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Teclado e Mouse ESP32
+Comment=Controla outro computador pela placa ESP32-S3 (Bluetooth)
+Exec=esp32-teclado-mouse
+Icon=esp32-teclado-mouse
+Categories=Utility;
+Terminal=false
