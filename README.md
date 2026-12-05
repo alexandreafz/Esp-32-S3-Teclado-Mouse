@@ -74,6 +74,11 @@ PSRAM, so smaller ones like N8R2 are fine too. I use the **N16R8**, the board th
 tested with. Avoid options with **N32** or ending in **V** (e.g. N32R8V): their octal flash needs
 other upload settings.
 
+**Cable:** on a computer with a USB-A port, use an ordinary USB-A → USB-C cable. On a computer
+with USB-C or on a phone, a USB-C → USB-C cable is enough (tested with the board linked above, with
+no OTG adapter). Use a data cable: some cheap cables only charge. If another board does not power
+up with a USB-C → USB-C cable, use a USB-C → USB-A OTG adapter plus the ordinary cable.
+
 > [!NOTE]
 > This is an affiliate link: you pay the same price and I get a small commission, which helps
 > keep the project going.
@@ -225,6 +230,11 @@ e mouse, o outro serve para energia e gravação): o firmware ocupa cerca de 0,7
 PSRAM, então as menores, como a N8R2, também funcionam. Eu uso a **N16R8**, a placa com que o
 projeto foi testado. Evite as opções com **N32** ou terminadas em **V** (ex.: N32R8V): a flash
 octal delas precisa de outras configurações de gravação.
+
+**Cabo:** num computador com porta USB-A, use um cabo USB-A → USB-C comum. Num computador com
+USB-C ou num celular, um cabo USB-C → USB-C basta (testado com a placa do link acima, sem adaptador
+OTG). Use um cabo de dados: alguns cabos baratos só carregam. Se outra placa não ligar com o cabo
+USB-C → USB-C, use um adaptador OTG USB-C → USB-A e o cabo comum.
 
 > [!NOTE]
 > Este é um link de afiliado: você paga o mesmo preço e eu recebo uma pequena comissão, que
