@@ -62,6 +62,22 @@ The **firmware** has to be built by you, because your PIN goes inside it (see be
 > (KDE Plasma 6 on Wayland). Other phones, distributions and desktops should work, but have not
 > been tested.
 
+### 🛒 Where to buy
+
+| Part | Link |
+|---|---|
+| ESP32-S3 development board with **two USB-C ports** | [AliExpress](https://s.click.aliexpress.com/e/_c3AbwGkp) |
+
+The listing has several options. Any option with **two USB-C ports** works (one is the
+keyboard and mouse, the other is for power and uploading): the firmware uses about 0.7 MB and no
+PSRAM, so smaller ones like N8R2 are fine too. I use the **N16R8**, the board this project was
+tested with. Avoid options with **N32** or ending in **V** (e.g. N32R8V): their octal flash needs
+other upload settings.
+
+> [!NOTE]
+> This is an affiliate link: you pay the same price and I get a small commission, which helps
+> keep the project going.
+
 ### 🔧 Firmware
 
 You need an **ESP32-S3** with native USB (e.g. ESP32-S3 DevKitC-1) and the **Arduino IDE** with
@@ -197,6 +213,22 @@ O **firmware** você compila, porque o seu PIN vai dentro dele (veja abaixo).
 > Testado com uma ESP32-S3 DevKitC-1, um Samsung Galaxy S20 FE (Android 13) e o **Debian 13**
 > (KDE Plasma 6 no Wayland). Outros celulares, distribuições e ambientes devem funcionar, mas
 > não foram testados.
+
+### 🛒 Onde comprar
+
+| Peça | Link |
+|---|---|
+| Placa ESP32-S3 com **dois conectores USB-C** | [AliExpress](https://s.click.aliexpress.com/e/_c3AbwGkp) |
+
+O anúncio tem várias opções. Qualquer opção com **dois conectores USB-C** serve (um é o teclado
+e mouse, o outro serve para energia e gravação): o firmware ocupa cerca de 0,7 MB e não usa
+PSRAM, então as menores, como a N8R2, também funcionam. Eu uso a **N16R8**, a placa com que o
+projeto foi testado. Evite as opções com **N32** ou terminadas em **V** (ex.: N32R8V): a flash
+octal delas precisa de outras configurações de gravação.
+
+> [!NOTE]
+> Este é um link de afiliado: você paga o mesmo preço e eu recebo uma pequena comissão, que
+> ajuda a manter o projeto.
 
 ### 🔧 Firmware
 
